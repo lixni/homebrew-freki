@@ -1,9 +1,9 @@
 class FrekiHall < Formula
   desc "Local dashboard for Freki sessions, kanban, and orchestration"
   homepage "https://github.com/lixni/Freki.Hall"
-  url "https://github.com/lixni/freki-releases/releases/download/freki-hall-v0.0.5/freki-hall-osx-arm64.tar.gz"
-  version "0.0.5"
-  sha256 "41f172603c3575c7a204100cac67ba54ea905444d048c0e21ac65288c7202470"
+  url "https://github.com/lixni/freki-releases/releases/download/freki-hall-v0.0.6/freki-hall-osx-arm64.tar.gz"
+  version "0.0.6"
+  sha256 "6bdd059424896df725619d4c68c23cd2d11f4a0a2accd2b1fb809b5d627eff1e"
 
   depends_on "lixni/freki/freki"
 
