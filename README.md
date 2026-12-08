@@ -132,9 +132,8 @@ brew install --cask freki-heim
 Installs **Freki Heim.app** in `/Applications`. Open it from Launchpad, Spotlight or
 Finder. It uses the `freki` CLI from this tap, which it finds in `/opt/homebrew/bin`.
 
-The app is ad-hoc signed and not notarized, so the cask clears the quarantine flag after
-install; otherwise macOS would refuse to open it. Because the signature changes with every
-release, macOS may ask again for keychain or local network access after an upgrade.
+The app is signed with Developer ID and notarized by Apple, so macOS opens it like any
+other downloaded app, and keychain and local network access carry over across upgrades.
 
 Uninstalling leaves the app's data in `~/Library/Application Support/FrekiHeim`. To remove
 that too:
