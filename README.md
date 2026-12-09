@@ -1,9 +1,10 @@
 # homebrew-freki
 
-Homebrew tap for [Freki](https://github.com/lixni/Freki) (an interactive coding-CLI agent)
-and Freki.Hall (its local web dashboard).
+Homebrew tap for [Freki](https://github.com/lixni/Freki) (an interactive coding-CLI agent),
+Freki.Hall (its local web dashboard) and Freki Heim (its native macOS app).
 
-macOS only for now (Apple Silicon / `osx-arm64`).
+macOS only for now. `freki` and `freki-hall` are Apple Silicon (`osx-arm64`) only;
+Freki Heim is universal (Apple Silicon and Intel) and needs macOS 14 or later.
 
 ## Install
 
@@ -11,6 +12,7 @@ macOS only for now (Apple Silicon / `osx-arm64`).
 brew tap lixni/homebrew-freki
 brew install freki
 brew install freki-hall   # optional: web dashboard for freki
+brew install --cask freki-heim   # optional: native macOS app for freki
 ```
 
 Homebrew may refuse to load formulae from a third-party tap the first time, with
@@ -21,7 +23,8 @@ once and re-run install:
 brew trust lixni/freki
 ```
 
-`freki-hall` depends on `freki` and installs it automatically if it isn't already present.
+`freki-hall` and `freki-heim` depend on `freki` and install it automatically if it isn't
+already present.
 
 ## Freki (CLI)
 
@@ -120,16 +123,37 @@ Write overrides to `~/.freki-hall/config.json` — it persists across `brew upgr
 (Environment variables, e.g. `ASPNETCORE_URLS=...`, still work too and take precedence
 over the file — useful for a one-off run without touching disk.)
 
+## Freki Heim (macOS app)
+
+```bash
+brew install --cask freki-heim
+```
+
+Installs **Freki Heim.app** in `/Applications`. Open it from Launchpad, Spotlight or
+Finder. It uses the `freki` CLI from this tap, which it finds in `/opt/homebrew/bin`.
+
+The app is signed with Developer ID and notarized by Apple, so macOS opens it like any
+other downloaded app, and keychain and local network access carry over across upgrades.
+
+Uninstalling leaves the app's data in `~/Library/Application Support/FrekiHeim`. To remove
+that too:
+
+```bash
+brew uninstall --zap freki-heim
+```
+
 ## Updating
 
 ```bash
 brew update
 brew upgrade freki freki-hall
+brew upgrade --cask freki-heim
 ```
 
 ## Uninstall
 
 ```bash
+brew uninstall --cask freki-heim
 brew uninstall freki freki-hall
 brew untap lixni/homebrew-freki
 ```
