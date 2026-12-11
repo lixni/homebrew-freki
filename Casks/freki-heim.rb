@@ -1,6 +1,6 @@
 cask "freki-heim" do
-  version "0.1.0"
-  sha256 "8fc8e553180afed8de99388e13e77a91e4597eace7d50467103de0e634746bfb"
+  version "0.1.1"
+  sha256 "d0eba03f83a88c49f097f678322f408769d609a7cd187f741128eb8eeacf47e4"
 
   url "https://github.com/lixni/freki-releases/releases/download/freki-heim-v#{version}/freki-heim-macos-universal.app.zip"
   name "Freki Heim"
@@ -11,13 +11,6 @@ cask "freki-heim" do
   depends_on formula: "lixni/freki/freki"
 
   app "Freki Heim.app"
-
-  # Ad-hoc signed, not notarized: without this Gatekeeper refuses to
-  # open an app downloaded by Homebrew.
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/Freki Heim.app"]
-  end
 
   zap trash: [
     "~/Library/Application Support/FrekiHeim",
