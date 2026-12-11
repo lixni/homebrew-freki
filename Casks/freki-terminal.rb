@@ -1,13 +1,13 @@
 cask "freki-terminal" do
-  version "0.0.18"
+  version "0.0.19"
 
   on_arm do
-    url "https://github.com/lixni/freki-releases/releases/download/freki-terminal-v0.0.18/freki-terminal-macos-arm64.app.zip"
-    sha256 "72bc5699ad340e98a3eb78c7bfda52abe672e30864ec00f1a3ac3bf267000bb0"
+    url "https://github.com/lixni/freki-releases/releases/download/freki-terminal-v0.0.19/freki-terminal-macos-arm64.app.zip"
+    sha256 "742020d47d67409818d724d29b05548574a9684998d2aa5b498b0116a14f56c7"
   end
   on_intel do
-    url "https://github.com/lixni/freki-releases/releases/download/freki-terminal-v0.0.18/freki-terminal-macos-x86_64.app.zip"
-    sha256 "f1e7200ea09734d06e9578ba132935031a84fd488efbdee1eee3e08de9ac8d60"
+    url "https://github.com/lixni/freki-releases/releases/download/freki-terminal-v0.0.19/freki-terminal-macos-x86_64.app.zip"
+    sha256 "6522156ded71764a5a7d9e937775c51c59af669933aeb7e10e7c59ea515b2d5e"
   end
 
   name "Freki Terminal"
@@ -18,12 +18,6 @@ cask "freki-terminal" do
 
   app "Freki Terminal.app"
   binary "#{appdir}/Freki Terminal.app/Contents/MacOS/freki-terminal"
-
-  # Ad-hoc signed, not notarized: without this Gatekeeper refuses to
-  # open an app downloaded by Homebrew.
-  postflight_steps do
-    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/Freki Terminal.app"]
-  end
 
   # Launch at login is a LaunchAgent whose file is the setting. It's
   # in zap, not uninstall, because uninstall also runs on upgrade and
