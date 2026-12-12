@@ -1,6 +1,6 @@
 cask "freki-heim" do
-  version "0.2.0"
-  sha256 "3d7c6bfa7cee9b309854a5d8546890c1746ae771bf4a1183c9195df34c9604e0"
+  version "0.2.1"
+  sha256 "ee8d82469f80e3f426bd31104b74c9f7fc40474ed4f1f0954545f09d372672e4"
 
   url "https://github.com/lixni/freki-releases/releases/download/freki-heim-v#{version}/freki-heim-macos-universal.app.zip"
   name "Freki Heim"
