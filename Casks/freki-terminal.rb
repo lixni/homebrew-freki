@@ -1,13 +1,13 @@
 cask "freki-terminal" do
-  version "0.0.21"
+  version "0.0.22"
 
   on_arm do
-    url "https://github.com/lixni/freki-releases/releases/download/freki-terminal-v0.0.21/freki-terminal-macos-arm64.app.zip"
-    sha256 "79f413e2edd8c5ad7be0d48825798e550d8820372e8ee8ff6f39236b63884959"
+    url "https://github.com/lixni/freki-releases/releases/download/freki-terminal-v0.0.22/freki-terminal-macos-arm64.app.zip"
+    sha256 "a61d7275c4264312f0aabef82d120e0ce5f6ceb4451a98c6b9a47d0d75c56c9c"
   end
   on_intel do
-    url "https://github.com/lixni/freki-releases/releases/download/freki-terminal-v0.0.21/freki-terminal-macos-x86_64.app.zip"
-    sha256 "9aa52268f5e56b37a1564ebdc0a4156d07d2643373b156774a77738831de11d9"
+    url "https://github.com/lixni/freki-releases/releases/download/freki-terminal-v0.0.22/freki-terminal-macos-x86_64.app.zip"
+    sha256 "86b704b57f6ce3f1aaba3c66684956afb2aa31a54fc89575f4dcac219aa55c61"
   end
 
   name "Freki Terminal"
