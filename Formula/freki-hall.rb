@@ -1,11 +1,13 @@
 class FrekiHall < Formula
   desc "Local dashboard for Freki sessions, kanban, and orchestration"
   homepage "https://github.com/lixni/Freki.Hall"
-  url "https://github.com/lixni/freki-releases/releases/download/freki-hall-v0.0.6/freki-hall-osx-arm64.tar.gz"
-  version "0.0.6"
-  sha256 "6bdd059424896df725619d4c68c23cd2d11f4a0a2accd2b1fb809b5d627eff1e"
+  url "https://github.com/lixni/freki-releases/releases/download/freki-hall-v0.0.7/freki-hall-osx-arm64.tar.gz"
+  version "0.0.7"
+  sha256 "2ad1fcd774729d97165dd232f85689850f40e0d65a0b2f7d42f4d9e3deb63ac6"
 
   depends_on "lixni/freki/freki"
+
+  preserve_rpath
 
   def install
     libexec.install Dir["*"]
